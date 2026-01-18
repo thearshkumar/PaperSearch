@@ -1,0 +1,34 @@
+{
+  "name": "research-rag-hybrid",
+  "version": "2.0.0",
+  "description": "Hybrid search engine for academic papers using vector embeddings and BM25 keyword search",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "populate": "node tools/scripts/populate-db.js",
+    "test": "node __tests__/unit/search.test.js",
+    "generate-core-ideas": "node tools/scripts/generate_core_ideas.js",
+    "analyze-storage": "node tools/scripts/analyse_storage.js",
+    "regenerate-embeddings": "node tools/scripts/regenerate_embeddings_hf.js",
+    "populate-popular": "node tools/scripts/populate-popular-papers.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "@xenova/transformers": "^2.10.0",
+    "dotenv": "^16.6.1",
+    "next": "^14.2.35",
+    "openai": "^4.104.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/react": "^18.2.46",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.3.3"
+  }
+}
